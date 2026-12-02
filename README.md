@@ -30,7 +30,7 @@ These highlights describe professional experience, not publicly available employ
 
 - [Gemma frontend](https://github.com/ananya-t14/gemma-app) and [backend](https://github.com/ananya-t14/gemma-backend): earlier full-stack project repositories.
 - [MovieTime](https://github.com/ananya-t14/movietime): Django and React movie-booking application with booking constraints and external movie-data integration.
-- [Personal portfolio](https://github.com/ananya-t14/portfolio): Next.js and Tailwind CSS portfolio repository.
+- [To-do App](https://github.com/ananya-t14/to-do-app): Vue and Express task-management project with versioned API modules, MongoDB persistence and task test specifications.
 
 ## Recognition
 
