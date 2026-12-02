@@ -26,11 +26,9 @@ These highlights describe professional experience, not publicly available employ
 | Data and messaging | PostgreSQL, Redis, Kafka, asynchronous processing |
 | Delivery and quality | AWS, Docker, NGINX, CI/CD, testing, production debugging |
 
-## Selected public projects
+## Featured project
 
-- [Gemma frontend](https://github.com/ananya-t14/gemma-app) and [backend](https://github.com/ananya-t14/gemma-backend): earlier full-stack project repositories.
-- [MovieTime](https://github.com/ananya-t14/movietime): Django and React movie-booking application with booking constraints and external movie-data integration.
-- [To-do App](https://github.com/ananya-t14/to-do-app): Vue and Express task-management project with versioned API modules, MongoDB persistence and task test specifications.
+- [Gemma frontend](https://github.com/ananya-t14/gemma-app) and [backend](https://github.com/ananya-t14/gemma-backend): a collaborative jewellery catalogue and blockchain-related ownership-tracking prototype built with Next.js, Express and ethers.
 
 ## Recognition
 
